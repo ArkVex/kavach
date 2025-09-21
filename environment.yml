@@ -1,0 +1,10 @@
+# spec file for Flask backend with ML model
+
+name: sih-backend
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - flask
+  - joblib
+  - xgboost
